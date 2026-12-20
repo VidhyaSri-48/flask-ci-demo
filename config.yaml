@@ -1,0 +1,5 @@
+application:
+  name: Devops learning app
+  port: 5000
+  version: "1.0.0"
+  environment: development
